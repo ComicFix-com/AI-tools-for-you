@@ -210,7 +210,7 @@ muse is a fast, state-of-the-art text-to-image generation and editing model.
 | [ProfilePicture.ai](http://www.profilepicture.ai) | Create Your Perfect Profile Picture With Ai. | The #1 AI Profile Picture Maker and Generator Your profile picture is the first thing people see when they look at your profile. We use artificial intelligence to generate an magical avatars of you that looks perfect and captures who you are. You can be anything or anyone!. | :x: |
 | [ReflectMe](http://reflectme.art) | Reflectme. - Generate Your AI Avatars!. | See yourself in a way you never have before! Generate your AI avatars, AI photos, AI photographies, profile pictures, LinkedIn professional profile photos, using artificial intelligence! Built on Stable Diffusion and Dreambooth. | :grey_question: |
 | [Stableboost](http://stableboost.ai) | Create Personalized Images With Ai!. | Upload a few photos of yourself, a loved one, a pet, a product, or a style you like, and we will automatically train an AI model to generate portraits of you in hundreds of different styles. | :x: |
-| [Theoasis](http://theoasis.com) | Oasis Â Never Worry How You Look on Camera Again. | Create a photorealistic avatar that you can use on every video platform. | :grey_question: |
+| [Theoasis](http://theoasis.com) | Oasis Â^@^S Never Worry How You Look on Camera Again. | Create a photorealistic avatar that you can use on every video platform. | :grey_question: |
 | [Tokkingheads](http://www.tokkingheads.com) | Bring Portraits to Life With AI Magic. Instantly. | . | :white_check_mark: |
 | [Tryitonai](http://www.tryitonai.com) | Stunning Professional Headshots & Portraits - Try It on AI. | Get professional studio quality headshots generated in less than 24hrs! Perfect for LinkedIn, social, team and dating photos. | :grey_question: |
 | [xpression camera 2.0](http://xpressioncamera.com) | Xpression Camera. | Become anyone on Zoom, Twitch, or any streaming video. | :grey_question: |
@@ -245,7 +245,7 @@ muse is a fast, state-of-the-art text-to-image generation and editing model.
 | [CodeAssist](http://plugins.jetbrains.com/plugin/20085-codeassist) | Codeassist Is an AI Assistant / Chatbot / Copilot for Programming - Jetbrains Marketplace. | It generates, changes, completes the code and answers questions. | :grey_question: |
 | [CodeGPT](http://www.codegpt.co/) | AI Inside Your Ide. | Improve your code with Code GPT AI. | :white_check_mark: |
 | [CodeWP](https://codewp.ai/?cwpref=9) | Codewp - AI Wordpress Code Generator & Assistant. | CodeWP is a WordPress code generator that uses AI and specialized models for WordPress, Woo and others to help you build better & quicker. | :white_check_mark: |
-| [Codeball](http://codeball.ai) | Codeball Â AI Powered Code Review. | Codeball finds bugs in your Pull Requests, and lets you ship faster and with higher confidence. | :grey_question: |
+| [Codeball](http://codeball.ai) | Codeball Â^@^S AI Powered Code Review. | Codeball finds bugs in your Pull Requests, and lets you ship faster and with higher confidence. | :grey_question: |
 | [Codecleaningbot](http://www.codecleaningbot.com) | Code Cleaning Bot. | Code Cleaning AI Bot fixes common code quality and security issues. Like: deleting unused and unreachable code, fixing SQL injection, etc. | :grey_question: |
 | [Codeium](http://www.codeium.com) | Codeium - The Modern Coding Superpower. | Fast AI-based code acceleration and free alternative to GitHub Copilot. | :white_check_mark: |
 | [Datamaker](http://www.datamaker.dev) | AI Powered Webflow Code & Copy Tools for Designers. | If you are a Webflow Designer or Webflow Developer then you need to see these tools. Use AI to create code and copy to solve your Webflow problems. | :grey_question: |
@@ -263,6 +263,7 @@ muse is a fast, state-of-the-art text-to-image generation and editing model.
 | [Text2SQL](http://www.text2sql.ai/) | Text2Sql.Ai - Generate SQL Queries With AI for Free!. | . | :white_check_mark: |
 | [Whatthediff](http://whatthediff.ai) | What-the-Diff – AI-Powered Code Review Assistant. | The AI-powered GitHub app that explains the changes within your pull requests in plain English. | :grey_question: |
 | [aidev.codes](https://aidev.codes/) | AI Dev Codes for You. | Create simple apps and demos just by entering specifications — a new type of AI prompt engineering. | :white_check_mark: |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. | Freemium |
 
 
 ### Content Generation & Seo
@@ -327,7 +328,7 @@ muse is a fast, state-of-the-art text-to-image generation and editing model.
 | Name | Title | Description | Offer Free Version |
 |---|---|---|:---:|
 | [AI Answers by Cohere](http://cohere.io) | Conversational AI Platform for Customer Support - Cohere. | AI-powered support assistance that finds answers from previous tickets. | :grey_question: |
-| [Bahasa](http://www.bahasa.ai) | Bahasa.Ai - Chatbot Which Serves Customers Fully. | Automation that helps your business serve millions of happy customers quickly powered by AI specially built for Bahasa Indonesia. | :grey_question: |
+| [Bahasa](http://www.bahasa.ai) | Bahasa.Ai - Chatbot Which Serves Customers Fully. | Automation that helps your business serve millions of happy customers quickly ^Tpowered by AI specially built for Bahasa Indonesia. | :grey_question: |
 | [EddyAI](http://eddyai.com) | Sell and Support Your Customers Automatically 24/7. | Increase Sales and Reduce Support Costs. | :white_check_mark: |
 | [ResolveAI](http://resolveai.co) | Resolveai. | Our AI chatbots are designed to understand customer issues and provide tailored, accurate responses in real time. | :grey_question: |
 
@@ -512,7 +513,7 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [ImgCreator](https://www.imgcreator.ai/) | ImgCreator | Creating images with text. Generate text-based images to help you think and create | :white_check_mark: |
 | [Imgupscaler](http://imgupscaler.com) | Smart PNG / JPG Image Upscaler. | Upscale and enhance your image by using the latest AI technology. | :grey_question: |
 | [Magic Eraser](http://magicstudio.com) | Magic Studio - Powered by Ai, Created by You. | Magic Studio helps you automatically edit and create images, using AI. | :grey_question: |
-| [Palette](http://palette.fm) | Palette - Colorize Photos. | A new AI colorizer. Colorize anything from old black-and-white photos¸, style your artwork¨, or give modern images a fresh look¶. It's as simple as Instagram. | :white_check_mark: |
+| [Palette](http://palette.fm) | Palette - Colorize Photos. | A new AI colorizer. Colorize anything from old black-and-white photos^_^S¸, style your artwork^N¨, or give modern images a fresh look^L¶. It's as simple as Instagram. | :white_check_mark: |
 | [ImageColorizer](https://imagecolorizer.com) | ImageColorizer | We use AI technology to restore old photos automatically | :white_check_mark: |
 | [PhotoFix](http://photofix.io) | Photofix - Magically Edit Photos With AI. | . | :grey_question: |
 | [Photorestoration](http://photorestoration.ai) | Old Photo Restoration Online - Photorestoration.Ai. | . | :grey_question: |
@@ -630,7 +631,7 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [Cover Letter AI](http://coverletter-ai.com) | Cover Letter AI. | The ultimate tool for crafting the perfect cover letter. | :grey_question: |
 | [Coverletterwrite](http://coverletterwrite.com) | Cover Letter Write. | Ask AI to write a personalized cover letter. | :grey_question: |
 | [Diffusion.chat](http://diffusion.chat) | Diffusion Chat. | . | :grey_question: |
-| [Digital Dogs](http://digitaldogs.ai) | The Digital Dogsâ¢. | Cross-app, AI Digital Dogs NFTs for Virtual worlds, VR, AR, social apps, games and more. | :grey_question: |
+| [Digital Dogs](http://digitaldogs.ai) | The Digital Dogsâ^D¢. | Cross-app, AI Digital Dogs NFTs for Virtual worlds, VR, AR, social apps, games and more. | :grey_question: |
 | [Excelformulabot](http://excelformulabot.com) | Excel & Google Sheets AI Formula Generator - Excelformulabot.Com. | Transform your text instructions into Excel & Google Sheets formulas in seconds with the help of AI. | :grey_question: |
 | [Explainpaper](http://www.explainpaper.com) | Explainpaper. | . | :grey_question: |
 | [Filechat](https://www.filechat.io/) | Explore Documents Using Artificial Intelligence. | Filechat is the perfect tool to explore documents using artificial intelligence. Simply upload your PDF and start asking questions to your personalized chatbot. | :white_check_mark: |
@@ -638,9 +639,9 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [Formulagod](http://www.formulagod.ai) | One Formula to Rule Them All. | Talk to sheets with built-in artificial intelligence. | :grey_question: |
 | [GPT Hotline](http://www.gpthotline.com) | GPT Hotline. | Connect with the world's smartest AI on WhatsApp. | :grey_question: |
 | [Gandhiji](http://www.messengerx.io) | Messengerx.Io - Chat With AI. | AI Powered Chat Apps for Everyone. | :grey_question: |
-| [GoalsGPT](http://www.tability.io) | Tability - Get Your Goals Out of Spreadsheets. | The easiest way to keep track of your OKRs and team goals. Align your team around outcomes â without feeling like a chore. | :grey_question: |
+| [GoalsGPT](http://www.tability.io) | Tability - Get Your Goals Out of Spreadsheets. | The easiest way to keep track of your OKRs and team goals. Align your team around outcomes â^@^S without feeling like a chore. | :grey_question: |
 | [Goatchat](http://goatchat.ai) | Goatchat AI - Avatar Chatgpt. | Did you ever want to ask Napoleon or Einstein a few questions? Well, now you have a chance. | :grey_question: |
-| [Hello History](http://www.hellohistory.ai) | Hello History - Chat With AI Generated Historical Figures. | With the help of modern AI & machine learning weâve brought historical figures back to life. Now is your chance to ask the questions youâve always wanted to ask. | :grey_question: |
+| [Hello History](http://www.hellohistory.ai) | Hello History - Chat With AI Generated Historical Figures. | With the help of modern AI & machine learning weâ^@^Yve brought historical figures back to life. Now is your chance to ask the questions youâ^@^Yve always wanted to ask. | :grey_question: |
 | [Infiniteconversation](http://infiniteconversation.com) | The Infinite Conversation. | An AI generated, never-ending discussion between Werner Herzog and Slavoj Žižek. | :grey_question: |
 | [Jot](http://www.jotapp.tech) | Jot - AI Ad Copy. | Jot automagically generates infinite ad copy variations for you using AI. Streamline your team's copywriting processes with artificial intelligence. Powered by OpenAI GPT-3. | :grey_question: |
 | [Justlearn](http://www.justlearn.com) | AI Friend, Chat & Call - Justlearn. | AI Friend, Chat & Call app designed to teach you anything. Voice. Diary. Music. Workout. | :grey_question: |
@@ -728,7 +729,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Move](https://www.move.ai/) | Move AI. | Capture high-quality motion data from video in any environment using mobile phones. | :grey_question: |
 | [Pictory](http://pictory.ai?ref=milana31) | Video Creation Made Easy. | Automatically create short, highly sharable branded videos from your long form content. | :grey_question: |
 | [Story Bard](http://www.storybard.co) | Video Stories Generated by AI. | . | :grey_question: |
-| [Supercreator AI](http://www.supercreator.ai) | Supercreator.Ai Â¢ Create Videos 10X Faster With AI. | . | :grey_question: |
+| [Supercreator AI](http://www.supercreator.ai) | Supercreator.Ai Â^@¢ Create Videos 10X Faster With AI. | . | :grey_question: |
 | [Waymark](http://waymark.com) | Boost Local Sales With Unbelievably Easy Video. | When TV, CTV, and digital ads are this effortless, the possibilities are limitless. High-impact ads are now open to everyone, with Waymark. | :grey_question: |
 | [Wzrd.ai](http://wzrd.ai) | Experience Your Sound. | WZRD augments your audio with immersive video powered by artificial intelligence. | :grey_question: |
 | [adobe sensei](https://www.adobe.com/sensei/creative-cloud-artificial-intelligence.html) | adobe sensei | you were hired to create, not to spend hours on end searching for stock photos or tagging videos. with adobe sensei taking care of everything from organizing, editing, and producing, you can focus your energy on what you actually love — ideating, experimenting, and creating. | :grey_question: |
@@ -896,7 +897,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [GetSound](https://www.getsound.ai/) | Welcome to the Future of Hospitality AI Soundscapes. | Relaxing soundscapes for saunas, showers, and massage areas. Pools, Beaches, Gardens, or Rooftops will get the perfect soundscape. Make your Lobby, Hallways, or Elevators unique again. Get more done with a natural soundscape for better focus and harmony. | :white_check_mark: |
 | [Gifts Genie](http://gen.gifts) | Genie - AI Gifts Generator. | . | :white_check_mark: |
 | [Suggest.Gift](https://suggest.gift/) | Suggest.Gif | . | :white_check_mark: |
-| [Glasp](http://glasp.co) | Glasp: Social Web Highlighter. | Highlight & add notes as you read.Create a library of your learning â¤ï¸. | :grey_question: |
+| [Glasp](http://glasp.co) | Glasp: Social Web Highlighter. | Highlight & add notes as you read.Create a library of your learning â^]¤ï¸^O. | :grey_question: |
 | [GooseAI](http://goose.ai) | Gooseai. | . | :grey_question: |
 | [Graham AI](http://www.grahamai.co) | Graham.Ai - Tech Tweet Generator. | . | :grey_question: |
 | [H2O AI](http://h2o.ai) | H2O.Ai - AI Cloud Platform. | . | :grey_question: |
@@ -932,7 +933,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Kive](http://www.kive.ai) | Kive - AI Canvas. | all your inspiration in one place. | :grey_question: |
 | [Kore.ai](http://kore.ai) | AI-First Experience Optimization Platform for Enterprises. | Kore.ai automates front-office and back-office interactions for every industry by deploying conversational AI-first virtual assistants and process assistants. | :grey_question: |
 | [Langotalk](http://www.langotalk.org) | Langotalk: Learn Languages 6X Faster With AI. | Have confident conversations in weeks instead of years. | :grey_question: |
-| [Letsenhance](http://letsenhance.io) | LetâS Enhance - Image Quality Online App & Free Photo Enlarger. | AI software to enhance and upscale pictures. Increase resolution and quality. Fix blurry, pixelated and bad images. Make every photo sharp and clear. | :white_check_mark: |
+| [Letsenhance](http://letsenhance.io) | Letâ^@^YS Enhance - Image Quality Online App & Free Photo Enlarger. | AI software to enhance and upscale pictures. Increase resolution and quality. Fix blurry, pixelated and bad images. Make every photo sharp and clear. | :white_check_mark: |
 | [Levity](http://levity.ai) | Levity - No-Code AI Workflow Automation Platform. | . | :grey_question: |
 | [Linkedin Posts Generator](http://sid.black) | Siddharth Verma - Full Stack Freelancer - Startup Guy. | Hi, I am Siddharth Verma. A start-up enthusiast with 6+ years of experience. I have worked with over 50+ SAAS companies helping them build robust scalable solutions, product and engineering problems. | :grey_question: |
 | [LuciaAI](http://luciaai.com) | Luciaai. | Lucia uses the latest and most advanced artificial intelligence technology. With Lucia you can write faster and better than ever before. | :grey_question: |
@@ -980,13 +981,13 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [PatternedAI](http://www.patterned.ai) | Patternai. | . | :grey_question: |
 | [Peppertype.ai](http://www.peppertype.ai) | Peppertype.Ai - Create Quality Content Faster. | Generate content that converts in seconds. | :grey_question: |
 | [PersonaCardAI](http://www.personacardai.com) | Personacardai - Find Your Top 3 Personas Profiles. | Stop spending hours in workshops to try to find your personas. Our AI reveals your top 3 personas profiles within your CRM with 20+ attributes. | :grey_question: |
-| [Petpic](http://www.petpic.ai) | Petpic.Ai. | Your favorite animal can now be anything, anywhere, even anyone. Just upload some pics and let AI do its creative magic ð«. | :grey_question: |
+| [Petpic](http://www.petpic.ai) | Petpic.Ai. | Your favorite animal can now be anything, anywhere, even anyone. Just upload some pics and let AI do its creative magic ð^_^R«. | :grey_question: |
 | [Petportrait](http://petportrait.ai) | Pet Portrait AI - Beautiful Custom Pet Portraits. | Looking for a thoughtful pet gift? Pet Portrait AI generates unique, custom-made portraits of your cats, dogs, and other pets in a variety of styles. Our AI technology ensures that each portrait is one-of-a-kind, just like your pet. | :grey_question: |
 | [Pfpmaker](http://pfpmaker.com) | Free Profile Picture Maker - Create an Awesome PFP Online. | Upload your photo to create a professional-looking profile picture and a matching background cover. | :white_check_mark: |
 | [Phantasmagoria](http://www.phantasmagoria.me) | . | . | :grey_question: |
 | [Phase](http://www.phase.art) | Welcome to Phase!. | . | :grey_question: |
 | [Photoleap](http://www.photoleapapp.com) | Text to Image - Creative & Powerful Photo Editing App by Lightricks. | Use all-in-one photo editor Photoleap for amazing creations on your iPhone: Change backgrounds, remove objects, create collages, apply filters & effects. | :white_check_mark: |
-| [Phraser](http://phraser.tech) | Phraser Â the Collaborative Creative AI Tool. | Phraser is an app that helps you create images using generative AI (Midjourney, Stable Diffusion, and DALLE 2), collaborate, and get inspired. | :grey_question: |
+| [Phraser](http://phraser.tech) | Phraser Â^@^T the Collaborative Creative AI Tool. | Phraser is an app that helps you create images using generative AI (Midjourney, Stable Diffusion, and DALLE 2), collaborate, and get inspired. | :grey_question: |
 | [Phygital](http://phygital.plus) | . | . | :grey_question: |
 | [pic2prompt](http://magicstudio.com) | magic studio - powered by ai, created by you. | magic studio helps you automatically edit and create images, using ai. | :grey_question: |
 | [podcast.ai](http://podcast.ai) | podcast.ai. | . | :grey_question: |
@@ -1029,7 +1030,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Promptextend](http://www.promptextend.com) | Promptextend - Extend/Generate AI Art Prompts for Midjourney. | . | :grey_question: |
 | [Prompthunt](http://www.prompthunt.com) | Prompt Hunt - Your Home for Exploring, Creating, and Sharing AI Art. | Create, explore, and share AI art using DALL·E, Stable Diffusion, and Midjourney. | :grey_question: |
 | [Promptomania](http://promptomania.com) | Promptomania: AI Art Community With Prompt Generator. | . | :grey_question: |
-| [Question Base](http://www.questionbase.com) | Scale Knowledge. | Question Base is a new kind of knowledge base. Powered by AI it answers your teamâs questions inside Slack. Automatically. | :grey_question: |
+| [Question Base](http://www.questionbase.com) | Scale Knowledge. | Question Base is a new kind of knowledge base. Powered by AI it answers your teamâ^@^Ys questions inside Slack. Automatically. | :grey_question: |
 | [Quillbot Paraphraser](http://quillbot.com) | . | . | :grey_question: |
 | [Quilt & Create](http://www.quiltcreate.com) | Quilt & Create. | . | :grey_question: |
 | [Quizgecko](http://quizgecko.com) | The AI Powered Quiz Generator - Quizgecko. | . | :grey_question: |
@@ -1043,7 +1044,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Reface](http://hey.reface.ai) | Reface. Be Anyone. | Create realistic face swap videos, GIFs and memes with just one selfie. | :grey_question: |
 | [Replica](http://replicastudios.com) | Synthesize Voice AI and Natural Sounding Text-to-Speech — Replica. | Try today with 30 minutes of free voice credit. | :white_check_mark: |
 | [RestorePhotos.io](https://www.restorephotos.io/) | Restoring Old Photos Using AI for Everyone. | Have old and blurry face photos? Let our AI restore them so those memories can live on. 100% free – restore your photos today. | :white_check_mark: |
-| [ResumAI](http://www.wonsulting.com) | Wonsulting - We Find Dream Jobs. | Weâve helped over 100,000 people land their dream jobs. Let our job search strategies take you from resumes to better days. | :grey_question: |
+| [ResumAI](http://www.wonsulting.com) | Wonsulting - We Find Dream Jobs. | Weâ^@^Yve helped over 100,000 people land their dream jobs. Let our job search strategies take you from resumes to better days. | :grey_question: |
 | [Resume Studio](http://resumestudio.careers) | . | . | :grey_question: |
 | [Reviewgenerator](http://reviewgenerator.app) | Reviewgenerator.App. | . | :grey_question: |
 | [Revive](http://letsrevive.app) | Revive - Envision Business Ideas With AI. | . | :grey_question: |
@@ -1070,7 +1071,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Splash](http://www.splashmusic.com) | Splash - Bringing the Joy of Music Making to Everyone. | . | :grey_question: |
 | [Stable Diffusion Prompt Generator](http://www.thomas.io) | Thomas.Io. | . | :grey_question: |
 | [Stabledojo](http://www.stabledojo.com) | Stabledojo. | . | :grey_question: |
-| [Steve AI](http://www.steve.ai) | Steve.Ai - WorldâS Fastest Way to Create Videos. | With our patented AI technology, you can make professional videos in MINUTES. See the MAGIC happen as the AI picks the right creative media assets for your Video. | :grey_question: |
+| [Steve AI](http://www.steve.ai) | Steve.Ai - Worldâ^@^YS Fastest Way to Create Videos. | With our patented AI technology, you can make professional videos in MINUTES. See the MAGIC happen as the AI picks the right creative media assets for your Video. | :grey_question: |
 | [Stocknews AI](http://stocknewsai.com) | Stocknews AI - AI Picked Stock News. | . | :grey_question: |
 | [StoriesbyAI](http://storiesby.ai) | Stories by AI - Substack. | . | :grey_question: |
 | [Storya](http://www.storya.app) | Storya - AI Publishing for Everyone. | . | :grey_question: |
@@ -1118,7 +1119,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [tweetspear](http://www.tweetspear.com) | tweetspear - boost your twitter engagement. | revolutionize your twitter engagement with  ai-powered suggested replies . | :grey_question: |
 | [twelve labs](http://twelvelabs.io) | twelve labs. | . | :grey_question: |
 | [typedroid](http://typedroid.com) | typedroid - free ai text generator. | . | :white_check_mark: |
-| [typestudio](http://www.typestudio.co) | type studio â edit your video by editing text. | type studio is a fast, simple, and joyful way to edit and growyour podcasts, streams, and interviews. | :grey_question: |
+| [typestudio](http://www.typestudio.co) | type studio â^@^U edit your video by editing text. | type studio is a fast, simple, and joyful way to edit and growyour podcasts, streams, and interviews. | :grey_question: |
 | [typly](http://typly.app) | typly - conversation level next!. | typly is the ultimate cutting edge ai keyboard that helps you to answer all your messages with a single click!🚀. | :grey_question: |
 | [usp](http://usp.ai) | maximize your blog - usp.ai. | awesome ai generated royalty free images for your stories and blog posts. | :white_check_mark: |
 | [uizard](http://uizard.io) | uizard - app, web, & ui design made easy - powered by ai. | . | :grey_question: |
@@ -1127,7 +1128,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Underduck](http://uberduck.ai) | Uberduck - Text-to-Speech, Voice Automation, Synthetic Media. | . | :grey_question: |
 | [Unpromptedgame](http://www.unpromptedgame.com) | . | . | :grey_question: |
 | [Unrealme](http://unrealme.io) | Unreal Me. | . | :grey_question: |
-| [Userevaluation](http://www.userevaluation.com) | User Evaluation Â the Customer Understanding Platform. | Whether you're focused on UI, UX Research, Design, or CX â User Evaluation's AI can answer all your questions. | :white_check_mark: |
+| [Userevaluation](http://www.userevaluation.com) | User Evaluation Â^@^S the Customer Understanding Platform. | Whether you're focused on UI, UX Research, Design, or CX â^@^S User Evaluation's AI can answer all your questions. | :white_check_mark: |
 | [Userpersona](http://userpersona.dev) | User Persona - AI-Generated User Personas. | . | :grey_question: |
 | [Validator AI](http://www.validatorai.com) | Validatorai.Com – Instant Help and Feedback With Our Startup Validator Tools for Entrepreneurs. | . | :grey_question: |
 | [Vee](http://vee.ai) | An Intelligent Consultant People Enjoy Talking To. Z Którą Ludzie Lubią Rozmawiać. | Vee has already spoken with 5 million Poles, effectively implementing business processes for dozens of companies from various industries. Vee przeprowadziła rozmowy już z ponad 5 milionami Polaków, skutecznie realizując procesy biznesowe dla dziesiątek firm z różnych branż. | :grey_question: |
@@ -1159,7 +1160,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Yepic AI](http://www.yepic.ai) | Your AI Video Toolkit - Create, Dub & Personalise Videos. | Create, Dub and Personalise Videos Anywhere. | :grey_question: |
 | [ai2sql](http://www.ai2sql.io) | SQL Query Builder - SQL Query Builder AI Bot. | With AI2sql, engineers and non-engineers can easily write efficient, error-free SQL queries without knowing SQL. It's time to take back your time!. | :white_check_mark: |
 | [bigmp4](http://bigmp4.com) | AI Video Enhancement, Using 2022 Cutting Edged AI Model to Lossless Enlarge Video, Enhance Video. | . | :grey_question: |
-| [codium](http://www.codium.ai/) | Codium Â¢ Code Fast. Break Fewer Things. | . | :grey_question: |
+| [codium](http://www.codium.ai/) | Codium Â^@¢ Code Fast. Break Fewer Things. | . | :grey_question: |
 | [deck.rocks](https://www.deck.rocks/) | Deck.Rocks: Generate Pitch Decks Using GPT-3. | . | :grey_question: |
 | [micro Dalle-2](http://micropay.ai) | Dalle-2 Image Generator - Micropay. | Anonymous and pay-as-you-go generative AI software. | :grey_question: |
 | [weelsaid labs](http://wellsaidlabs.com) | . | . | :grey_question: |
