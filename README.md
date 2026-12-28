@@ -568,6 +568,7 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [Reply](https://reply.io/) | Reply: Get more meetings in a click | Reply is your all-in-one sales engagement platform to create new opportunities at scale while keeping every touchpoint personal | :x: |
 | [Filtpod](https://filtpod.com/engage-ai/) | Filtpod | Empower Introverts, SMB Owners, and BDMs with AI in building relationships on LinkedIn  | :white_check_mark: |
 | [Howler](https://www.howler.media/) | Howler | Use Howler to run automated PR campaigns to relevant journalists in your niche  | :x: |
+| [Sofia](https://www.sofia-post.com/en) | Social Media Scheduling From WhatsApp | Turn a photo into editable social captions and schedule approved posts for multiple networks. | :white_check_mark: |
 
 **[⬆ back to index](#index)**
 
